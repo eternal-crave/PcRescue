@@ -1,8 +1,8 @@
 # PcRescue
 
-A Claude Code skill and toolkit for rescuing a Windows PC that can't be fixed in place: it blue-screens with any stop code, crashes even in Safe Mode, freezes, boot-loops or won't stay up long enough to work on. Claude works from a second, working Windows computer connected to the faulty PC by a direct Ethernet cable, over key-only SSH. It checks the drives (SMART, link errors, whole-disk read tests), RAM, crash dumps and event logs, offers to back up personal files over the cable, and makes repairs one confirmed step at a time.
+*A SkillForge shard.*
 
-A [Skillforge](https://github.com/eternal-crave/skillforge) shard, kept in its own repo because it ships with its rescue-USB tools and scripts.
+A Claude Code skill and toolkit for rescuing a Windows PC that can't be fixed in place: it blue-screens with any stop code, crashes even in Safe Mode, freezes, boot-loops or won't stay up long enough to work on. Claude works from a second, working Windows computer connected to the faulty PC by a direct Ethernet cable, over key-only SSH. It checks the drives (SMART, link errors, whole-disk read tests), RAM, crash dumps and event logs, offers to back up personal files over the cable, and makes repairs one confirmed step at a time.
 
 ## Two ways to work on the PC
 
